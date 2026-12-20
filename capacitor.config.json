@@ -1,0 +1,9 @@
+{
+  "appId": "de.vokabelprofi.app",
+  "appName": "Vokabel-Profi",
+  "webDir": "www",
+  "bundledWebRuntime": false,
+  "server": {
+    "androidScheme": "https"
+  }
+}
